@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f8f8f8;
+  color: #333;
+}
+
+header {
+  padding: 20px 80px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #7b2ff7;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #444;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #7b2ff7;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.talk-btn {
+  background: #7b2ff7;
+  color: #fff;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+}
+
+.hero-text {
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.hero-text h1 span {
+  color: #7b2ff7;
+}
+
+.hero-text h3 {
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  color: #777;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.primary-btn {
+  background: #7b2ff7;
+  color: white;
+}
+
+.outline-btn {
+  border: 2px solid #7b2ff7;
+  color: #7b2ff7;
+  background: transparent;
+}
+
+.primary-btn:hover,
+.talk-btn:hover {
+  background: #5c12c0;
+}
+
+.outline-btn:hover {
+  background: #7b2ff7;
+  color: white;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #7b2ff7;
+  font-size: 18px;
+  border: 2px solid #7b2ff7;
+  padding: 10px;
+  border-radius: 49%;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #7b2ff7;
+  color: #fff;
+}
+
+.hero-image img {
+  width: 380px;
+  border-radius: 10px;
+}
+
+.hide { display: none; }
+.ss { font-size: 50px; }
+.ssm { color: blue; }   
+.sss { color: orange; } 
+button { background: none; border: none; cursor: pointer; }
+body { background-color: white; transition: 0.5s; } 
